@@ -20,3 +20,9 @@ nodemailer
 nodemon
 path
 
+
+opepn from git bash
+cd desktop
+git clone (repo link)
+cd into repo
+code .
