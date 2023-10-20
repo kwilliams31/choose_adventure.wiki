@@ -1,7 +1,7 @@
 
 *to remember
 .env, mongo_uri and pwd
-(also add this to the secret variable in github pages)
+(also add this to the secret variable in github pages and render)
 
 add engines to json pckg
 node and npm
